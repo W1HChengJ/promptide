@@ -1,0 +1,4 @@
+interface:
+  display_name: "Promptide 意澄"
+  short_description: "用简短问答澄清关键需求，生成保留用户原意和执行边界的提示词"
+  default_prompt: "使用 $promptide 帮我梳理下面的想法，确认关键歧义后生成提示词。"
