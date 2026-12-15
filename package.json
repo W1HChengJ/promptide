@@ -1,0 +1,38 @@
+{
+  "name": "dsh-plugin-promptide",
+  "version": "2.2.0",
+  "description": "意澄 Promptide · 从草稿生成提示词。输入框模式菜单和 /promptide 技能。",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/W1HChengJ/promptide.git"
+  },
+  "type": "module",
+  "main": "./harness/host.mjs",
+  "icon": "./harness/icon.svg",
+  "exports": {
+    ".": "./harness/host.mjs",
+    "./client": "./harness/client.js",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./icon": "./harness/icon.svg"
+  },
+  "files": [
+    "harness",
+    "cordis.patch.yml",
+    "skills/promptide"
+  ],
+  "engines": {
+    "dsh": ">=0.2.2-rc.1 <0.4.0-0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}

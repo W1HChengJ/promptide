@@ -1,0 +1,3 @@
+- insert:
+    - id: promptide-skill
+      name: dsh-plugin-promptide
